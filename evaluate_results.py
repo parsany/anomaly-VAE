@@ -57,6 +57,14 @@ MODELS = {
         "heatmap": "./output/anomaly_heatmap_mae.tif",
         "metrics": "./output/results_mae.json",
     },
+    # "Masked Variational Autoencoder": {
+    # "heatmap": "anomaly_heatmap_masked_vae.tif",
+    # "metrics": "results_masked_vae.json"
+    # },
+    # "Memory AE (SOTA)": {
+    # "heatmap": "anomaly_heatmap_memae.tif",
+    # "metrics": "results_memae.json"
+    # },
 }
 
 # --- Helper Functions ---
