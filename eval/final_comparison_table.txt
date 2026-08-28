@@ -1,0 +1,11 @@
+Model,AUC Score,MSE Loss
+Masked Autoencoder,0.9384,0.000942
+ResNet AE (Pro),0.8637,0.00381
+Variational AE (VAE),0.8154,0.007907
+Simple AE,0.8122,0.007819
+Beta-VAE,0.8025,0.010971
+Sparse AE,0.7807,0.01259
+Convolutional AE (CAE),0.7799,0.005507
+Contractive AE,0.7624,1.3e-05
+Denoising AE,0.7565,0.010707
+SSIM Autoencoder,0.7533,0.003096

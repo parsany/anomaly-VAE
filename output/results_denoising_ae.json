@@ -1,0 +1,7 @@
+{
+    "model": "Denoising Autoencoder",
+    "mse": 0.010707154081826773,
+    "mae": 0.051549499495587216,
+    "reconstruction_error": 0.010707154081826773,
+    "accuracy": "94.85%"
+}

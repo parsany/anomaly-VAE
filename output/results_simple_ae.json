@@ -1,0 +1,7 @@
+{
+    "model": "Simple Autoencoder (Improved)",
+    "mse": 0.00781887354560262,
+    "mae": 0.04067078772264939,
+    "reconstruction_error": 0.00781887354560262,
+    "accuracy": "95.93%"
+}

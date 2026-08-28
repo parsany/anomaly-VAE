@@ -1,0 +1,29 @@
+# Generated model outputs — regenerate with run_pipeline.py
+output/
+
+# Evaluation plots and tables — regenerate with evaluate_results.py
+# (keep eval/ in git if you want results visible on GitHub, remove the line below to do so)
+# eval/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor temp/backup files
+*.md~
+*.txt~
+*.py~
+
+# Data archives
+*.rar
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+env/
